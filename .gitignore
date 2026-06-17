@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+venv/
+.env
+
+# Models (large binary files)
+models/*.pkl
+models/*.h5
+models/*.pt
+
+# Data files
+data/*.csv
+data/*.db
+data/*.xlsx
+data/*.json
+
+# Streamlit
+.streamlit/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+streamlit_stdout.txt
+streamlit_stderr.txt
+api_test_*.txt

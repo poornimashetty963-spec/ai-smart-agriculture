@@ -1,0 +1,21 @@
+{
+  "generated_at": "2026-06-16T10:46:56.382126",
+  "risk_categories": [
+    "Soil",
+    "Weather",
+    "Yield",
+    "Disease",
+    "Water",
+    "Market"
+  ],
+  "assessment_methods": {
+    "soil": "Quality score + nutrient deficiency analysis",
+    "weather": "Temperature, rainfall, wind, condition analysis",
+    "yield": "Predicted vs baseline yield ratio",
+    "disease": "Disease type, severity, confidence assessment",
+    "water": "Rainfall vs crop water requirement comparison",
+    "market": "Price volatility, demand, yield impact analysis"
+  },
+  "test_scenarios": 3,
+  "status": "enhanced"
+}

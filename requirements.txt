@@ -1,0 +1,13 @@
+fastapi
+flask
+flask-cors
+joblib
+numpy
+opencv-python
+pandas
+requests
+scikit-learn
+torch
+torchaudio
+torchvision
+uvicorn

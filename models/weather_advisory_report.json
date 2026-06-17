@@ -1,0 +1,75 @@
+{
+  "summary": {
+    "total_records": 500,
+    "risk_distribution": {
+      "Low": 333,
+      "Moderate": 98,
+      "High": 69
+    },
+    "season_distribution": {
+      "Rabi": 126,
+      "Summer": 126,
+      "Monsoon": 125,
+      "Autumn": 123
+    },
+    "condition_distribution": {
+      "Clear": 271,
+      "Cloudy": 29,
+      "Hot": 52,
+      "Rainy": 106,
+      "Stormy": 42
+    },
+    "temperature_distribution": {
+      "Moderate": 249,
+      "Warm": 159,
+      "Hot": 54,
+      "Cold": 38
+    },
+    "humidity_distribution": {
+      "Moderate": 154,
+      "Humid": 145,
+      "Dry": 141,
+      "Very Humid": 60
+    },
+    "rainfall_distribution": {
+      "Light": 241,
+      "Moderate": 68,
+      "Dry": 80,
+      "Extreme": 61,
+      "Heavy": 50
+    },
+    "wind_distribution": {
+      "Calm": 71,
+      "Moderate": 318,
+      "Windy": 111
+    },
+    "disease_risk_distribution": {
+      "Powdery Mildew": {
+        "Low": 0,
+        "Moderate": 0,
+        "High": 68
+      },
+      "Bacterial Spot": {
+        "Low": 0,
+        "Moderate": 0,
+        "High": 64
+      },
+      "Rust Disease": {
+        "Low": 0,
+        "Moderate": 0,
+        "High": 45
+      },
+      "Leaf Blight": {
+        "Low": 0,
+        "Moderate": 0,
+        "High": 39
+      }
+    },
+    "avg_temperature": 26.9,
+    "avg_humidity": 60.2,
+    "avg_rainfall": 54.6,
+    "avg_wind_speed": 12.6,
+    "high_risk_pct": 13.8,
+    "low_risk_pct": 66.6
+  }
+}

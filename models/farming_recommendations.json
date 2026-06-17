@@ -1,0 +1,518 @@
+{
+  "generated_at": "2026-06-16T10:39:41.224219",
+  "total_scenarios": 5,
+  "scenarios": {
+    "Rice": {
+      "crop": "Rice",
+      "season": "Monsoon",
+      "fertilizer": {
+        "recommendations": [
+          {
+            "nutrient": "Nitrogen",
+            "status": "Deficient",
+            "current": 35,
+            "optimal": 120,
+            "fertilizer": "Urea (46-0-0)",
+            "rate": "120-150 kg/ha",
+            "timing": "Apply in 2-3 split doses during growing season",
+            "alternatives": [
+              "Ammonium Sulfate",
+              "Calcium Ammonium Nitrate",
+              "Farmyard Manure"
+            ]
+          },
+          {
+            "nutrient": "Phosphorus",
+            "status": "Deficient",
+            "current": 25,
+            "optimal": 60,
+            "fertilizer": "Single Super Phosphate (16% P2O5)",
+            "rate": "60-80 kg P2O5/ha",
+            "timing": "Apply as basal dose before sowing",
+            "alternatives": [
+              "Rock Phosphate",
+              "Diammonium Phosphate (DAP)",
+              "Bone Meal"
+            ]
+          },
+          {
+            "nutrient": "Potassium",
+            "status": "Deficient",
+            "current": 20,
+            "optimal": 40,
+            "fertilizer": "Muriate of Potash (KCl, 60% K2O)",
+            "rate": "40-60 kg K2O/ha",
+            "timing": "Apply as basal or in two splits",
+            "alternatives": [
+              "Potassium Sulfate",
+              "Wood Ash",
+              "Banana peel compost"
+            ]
+          }
+        ],
+        "notes": "Split N into 3 doses: basal, tillering, panicle initiation",
+        "crop": "Rice"
+      },
+      "irrigation": {
+        "method": "Flood irrigation / Puddle",
+        "frequency": "Continuous flooding (5-7 cm standing water) (reduce if rainfall continues)",
+        "critical_stages": "Tillering, Panicle initiation, Flowering",
+        "adjustment": "Reduce irrigation frequency due to sufficient rainfall",
+        "crop": "Rice"
+      },
+      "pest_management": {
+        "disease": "No specific pest risk detected",
+        "pests": [
+          "Monitor fields regularly for early pest signs"
+        ],
+        "biological": [
+          "Apply neem oil as preventive measure",
+          "Introduce beneficial insects like ladybugs"
+        ],
+        "chemical": [
+          "Use only if pest population exceeds economic threshold"
+        ],
+        "cultural": "Maintain field hygiene; remove crop debris; practice crop rotation",
+        "source": "preventive"
+      },
+      "crop_rotation": {
+        "good_predecessors": [
+          "Legumes",
+          "Maize",
+          "Green manure"
+        ],
+        "avoid_after": [
+          "Rice",
+          "Sugarcane"
+        ],
+        "rest_period": "1 season"
+      },
+      "harvest_planning": {
+        "duration": "120-150 days",
+        "harvest_window": "When grains turn golden brown",
+        "moisture": "20-22%",
+        "method": "Combine harvester or manual harvesting",
+        "storage": "Dry to 14% moisture before storage",
+        "season_note": "Plan harvest during dry spells; use mechanical drying if needed",
+        "crop": "Rice",
+        "season": "Monsoon"
+      },
+      "priority_actions": [
+        "Apply Urea (46-0-0) (120-150 kg/ha) - Nitrogen deficient",
+        "Apply Single Super Phosphate (16% P2O5) (60-80 kg P2O5/ha) - Phosphorus deficient",
+        "Apply Muriate of Potash (KCl, 60% K2O) (40-60 kg K2O/ha) - Potassium deficient"
+      ],
+      "seasonal_tip": "Ensure proper drainage; prepare for paddy transplantation; watch for fungal diseases"
+    },
+    "Wheat": {
+      "crop": "Wheat",
+      "season": "Rabi",
+      "fertilizer": {
+        "recommendations": [
+          {
+            "nutrient": "Nitrogen",
+            "status": "Optimal",
+            "current": 70,
+            "optimal": 100,
+            "fertilizer": "Urea (46-0-0)",
+            "rate": "60-80 kg/ha (maintenance dose)",
+            "timing": "Apply as top dressing during vegetative growth",
+            "alternatives": [
+              "Compost tea",
+              "Vermicompost"
+            ]
+          },
+          {
+            "nutrient": "Phosphorus",
+            "status": "Optimal",
+            "current": 45,
+            "optimal": 50,
+            "fertilizer": "Single Super Phosphate",
+            "rate": "30-40 kg P2O5/ha",
+            "timing": "Apply as basal dose",
+            "alternatives": [
+              "Compost",
+              "Green manure"
+            ]
+          },
+          {
+            "nutrient": "Potassium",
+            "status": "Optimal",
+            "current": 30,
+            "optimal": 30,
+            "fertilizer": "Muriate of Potash",
+            "rate": "20-30 kg K2O/ha (maintenance)",
+            "timing": "Apply during land preparation",
+            "alternatives": [
+              "Compost",
+              "Crop residue incorporation"
+            ]
+          }
+        ],
+        "notes": "Apply full P & K as basal; N in 2 splits",
+        "crop": "Wheat"
+      },
+      "irrigation": {
+        "method": "Sprinkler / Furrow",
+        "frequency": "5-6 irrigations per season",
+        "critical_stages": "Crown root initiation, Tillering, Grain filling",
+        "adjustment": "Standard irrigation schedule recommended",
+        "crop": "Wheat"
+      },
+      "pest_management": {
+        "disease": "No specific pest risk detected",
+        "pests": [
+          "Monitor fields regularly for early pest signs"
+        ],
+        "biological": [
+          "Apply neem oil as preventive measure",
+          "Introduce beneficial insects like ladybugs"
+        ],
+        "chemical": [
+          "Use only if pest population exceeds economic threshold"
+        ],
+        "cultural": "Maintain field hygiene; remove crop debris; practice crop rotation",
+        "source": "preventive"
+      },
+      "crop_rotation": {
+        "good_predecessors": [
+          "Rice",
+          "Cotton",
+          "Legumes"
+        ],
+        "avoid_after": [
+          "Wheat",
+          "Barley"
+        ],
+        "rest_period": "1 season"
+      },
+      "harvest_planning": {
+        "duration": "100-130 days",
+        "harvest_window": "When stalks turn golden and grains harden",
+        "moisture": "14-16%",
+        "method": "Combine harvester",
+        "storage": "Dry to 12% moisture before storage",
+        "season_note": "Harvest during March-April in dry weather; ensure proper drying before storage",
+        "crop": "Wheat",
+        "season": "Rabi"
+      },
+      "priority_actions": [
+        "All conditions favorable \u2014 continue standard farm management"
+      ],
+      "seasonal_tip": "Focus on irrigation management; protect from frost; prepare for March-April harvest"
+    },
+    "Maize": {
+      "crop": "Maize",
+      "season": "Summer",
+      "fertilizer": {
+        "recommendations": [
+          {
+            "nutrient": "Nitrogen",
+            "status": "Deficient",
+            "current": 30,
+            "optimal": 140,
+            "fertilizer": "Urea (46-0-0)",
+            "rate": "120-150 kg/ha",
+            "timing": "Apply in 2-3 split doses during growing season",
+            "alternatives": [
+              "Ammonium Sulfate",
+              "Calcium Ammonium Nitrate",
+              "Farmyard Manure"
+            ]
+          },
+          {
+            "nutrient": "Phosphorus",
+            "status": "Deficient",
+            "current": 25,
+            "optimal": 60,
+            "fertilizer": "Single Super Phosphate (16% P2O5)",
+            "rate": "60-80 kg P2O5/ha",
+            "timing": "Apply as basal dose before sowing",
+            "alternatives": [
+              "Rock Phosphate",
+              "Diammonium Phosphate (DAP)",
+              "Bone Meal"
+            ]
+          },
+          {
+            "nutrient": "Potassium",
+            "status": "Deficient",
+            "current": 15,
+            "optimal": 50,
+            "fertilizer": "Muriate of Potash (KCl, 60% K2O)",
+            "rate": "40-60 kg K2O/ha",
+            "timing": "Apply as basal or in two splits",
+            "alternatives": [
+              "Potassium Sulfate",
+              "Wood Ash",
+              "Banana peel compost"
+            ]
+          }
+        ],
+        "notes": "Apply N in 3 splits; P & K as basal",
+        "crop": "Maize"
+      },
+      "irrigation": {
+        "method": "Furrow / Drip",
+        "frequency": "Every 7-10 days",
+        "critical_stages": "Silking, Tasseling, Grain filling",
+        "adjustment": "Standard irrigation schedule recommended",
+        "crop": "Maize"
+      },
+      "pest_management": {
+        "disease": "Leaf Blight",
+        "pests": [
+          "Brown spot fungus",
+          "Helminthosporium oryzae"
+        ],
+        "biological": [
+          "Trichoderma viride",
+          "Pseudomonas fluorescens"
+        ],
+        "chemical": [
+          "Mancozeb 75% WP @ 2.5 g/L",
+          "Carbendazim 50% WP @ 1 g/L"
+        ],
+        "cultural": "Remove crop debris; avoid dense planting; ensure good drainage",
+        "source": "disease_detected"
+      },
+      "crop_rotation": {
+        "good_predecessors": [
+          "Legumes",
+          "Wheat",
+          "Root crops"
+        ],
+        "avoid_after": [
+          "Maize",
+          "Sorghum"
+        ],
+        "rest_period": "1 season"
+      },
+      "harvest_planning": {
+        "duration": "90-120 days",
+        "harvest_window": "When husk turns brown and kernels dent",
+        "moisture": "25-30%",
+        "method": "Hand picking or mechanical picker",
+        "storage": "Dry to 15% moisture before storage",
+        "season_note": "Harvest during June-July; monitor for pest attacks during storage",
+        "crop": "Maize",
+        "season": "Summer"
+      },
+      "priority_actions": [
+        "Apply Urea (46-0-0) (120-150 kg/ha) - Nitrogen deficient",
+        "Apply Single Super Phosphate (16% P2O5) (60-80 kg P2O5/ha) - Phosphorus deficient",
+        "Apply Muriate of Potash (KCl, 60% K2O) (40-60 kg K2O/ha) - Potassium deficient",
+        "Apply treatment for Leaf Blight - disease detected",
+        "Implement pest management for Leaf Blight"
+      ],
+      "seasonal_tip": "Ensure adequate irrigation; use mulch to retain moisture; monitor pest populations"
+    },
+    "Sugarcane": {
+      "crop": "Sugarcane",
+      "season": "Monsoon",
+      "fertilizer": {
+        "recommendations": [
+          {
+            "nutrient": "Nitrogen",
+            "status": "Optimal",
+            "current": 80,
+            "optimal": 250,
+            "fertilizer": "Urea (46-0-0)",
+            "rate": "60-80 kg/ha (maintenance dose)",
+            "timing": "Apply as top dressing during vegetative growth",
+            "alternatives": [
+              "Compost tea",
+              "Vermicompost"
+            ]
+          },
+          {
+            "nutrient": "Phosphorus",
+            "status": "Optimal",
+            "current": 55,
+            "optimal": 80,
+            "fertilizer": "Single Super Phosphate",
+            "rate": "30-40 kg P2O5/ha",
+            "timing": "Apply as basal dose",
+            "alternatives": [
+              "Compost",
+              "Green manure"
+            ]
+          },
+          {
+            "nutrient": "Potassium",
+            "status": "Optimal",
+            "current": 45,
+            "optimal": 100,
+            "fertilizer": "Muriate of Potash",
+            "rate": "20-30 kg K2O/ha (maintenance)",
+            "timing": "Apply during land preparation",
+            "alternatives": [
+              "Compost",
+              "Crop residue incorporation"
+            ]
+          }
+        ],
+        "notes": "Heavy feeder; apply N in 3-4 splits",
+        "crop": "Sugarcane"
+      },
+      "irrigation": {
+        "method": "Furrow / Drip",
+        "frequency": "Every 7-10 days; 25-30 irrigations (reduce if rainfall continues)",
+        "critical_stages": "Germination, Tillering, Grand growth",
+        "adjustment": "Reduce irrigation frequency due to sufficient rainfall",
+        "crop": "Sugarcane"
+      },
+      "pest_management": {
+        "disease": "Rust Disease",
+        "pests": [
+          "Puccinia fungus species"
+        ],
+        "biological": [
+          "Bacillus subtilis",
+          "Trichoderma harzianum"
+        ],
+        "chemical": [
+          "Propiconazole 25% EC @ 1 ml/L",
+          "Tebuconazole 50% EW @ 1 ml/L"
+        ],
+        "cultural": "Use resistant varieties; avoid excess nitrogen; crop rotation with non-host crops",
+        "source": "disease_detected"
+      },
+      "crop_rotation": {
+        "good_predecessors": [
+          "Rice",
+          "Legumes",
+          "Green manure"
+        ],
+        "avoid_after": [
+          "Sugarcane",
+          "Maize"
+        ],
+        "rest_period": "2 seasons"
+      },
+      "harvest_planning": {
+        "duration": "10-14 months",
+        "harvest_window": "When juice brix reaches 18-20%",
+        "moisture": "N/A",
+        "method": "Manual cutting or mechanical harvester",
+        "storage": "Process within 24-48 hours of harvest",
+        "season_note": "Plan harvest during dry spells; use mechanical drying if needed",
+        "crop": "Sugarcane",
+        "season": "Monsoon"
+      },
+      "priority_actions": [
+        "Ensure proper drainage - heavy rainfall expected",
+        "Apply treatment for Rust Disease - disease detected",
+        "Implement pest management for Rust Disease"
+      ],
+      "seasonal_tip": "Ensure proper drainage; prepare for paddy transplantation; watch for fungal diseases"
+    },
+    "Cotton": {
+      "crop": "Cotton",
+      "season": "Summer",
+      "fertilizer": {
+        "recommendations": [
+          {
+            "nutrient": "Nitrogen",
+            "status": "Optimal",
+            "current": 65,
+            "optimal": 100,
+            "fertilizer": "Urea (46-0-0)",
+            "rate": "60-80 kg/ha (maintenance dose)",
+            "timing": "Apply as top dressing during vegetative growth",
+            "alternatives": [
+              "Compost tea",
+              "Vermicompost"
+            ]
+          },
+          {
+            "nutrient": "Phosphorus",
+            "status": "Optimal",
+            "current": 35,
+            "optimal": 50,
+            "fertilizer": "Single Super Phosphate",
+            "rate": "30-40 kg P2O5/ha",
+            "timing": "Apply as basal dose",
+            "alternatives": [
+              "Compost",
+              "Green manure"
+            ]
+          },
+          {
+            "nutrient": "Potassium",
+            "status": "Optimal",
+            "current": 30,
+            "optimal": 50,
+            "fertilizer": "Muriate of Potash",
+            "rate": "20-30 kg K2O/ha (maintenance)",
+            "timing": "Apply during land preparation",
+            "alternatives": [
+              "Compost",
+              "Crop residue incorporation"
+            ]
+          }
+        ],
+        "notes": "Apply N in 2-3 splits; avoid excess N",
+        "crop": "Cotton"
+      },
+      "irrigation": {
+        "method": "Drip / Furrow",
+        "frequency": "Every 10-15 days",
+        "critical_stages": "Flowering, Boll development",
+        "adjustment": "Standard irrigation schedule recommended",
+        "crop": "Cotton"
+      },
+      "pest_management": {
+        "disease": "Bacterial Spot",
+        "pests": [
+          "Xanthomonas campestris",
+          "Pseudomonas syringae"
+        ],
+        "biological": [
+          "Copper oxychloride 50% WP",
+          "Streptomycin sulfate"
+        ],
+        "chemical": [
+          "Copper hydroxide 77% WP @ 2 g/L",
+          "Kasugamycin 5% SL @ 2 ml/L"
+        ],
+        "cultural": "Use certified disease-free seeds; avoid working in wet fields; 3-year crop rotation",
+        "source": "disease_detected"
+      },
+      "crop_rotation": {
+        "good_predecessors": [
+          "Legumes",
+          "Wheat",
+          "Maize"
+        ],
+        "avoid_after": [
+          "Cotton",
+          "Okra"
+        ],
+        "rest_period": "1 season"
+      },
+      "harvest_planning": {
+        "duration": "150-180 days",
+        "harvest_window": "When bolls burst open fully",
+        "moisture": "N/A",
+        "method": "Hand picking or mechanical picker",
+        "storage": "Store in dry, ventilated area",
+        "season_note": "Harvest during June-July; monitor for pest attacks during storage",
+        "crop": "Cotton",
+        "season": "Summer"
+      },
+      "priority_actions": [
+        "Apply treatment for Bacterial Spot - disease detected",
+        "Implement pest management for Bacterial Spot"
+      ],
+      "seasonal_tip": "Ensure adequate irrigation; use mulch to retain moisture; monitor pest populations"
+    }
+  },
+  "module_summary": {
+    "fertilizer_recommendations": 6,
+    "irrigation_methods": 11,
+    "pest_management_plans": 4,
+    "crop_rotation_guides": 11,
+    "crops_supported": 11
+  }
+}

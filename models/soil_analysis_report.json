@@ -1,0 +1,83 @@
+{
+  "summary": {
+    "total_samples": 500,
+    "health_distribution": {
+      "Needs Attention": 192,
+      "Requires Intervention": 204,
+      "Healthy": 104
+    },
+    "quality_distribution": {
+      "Average": 58,
+      "Excellent": 310,
+      "Poor": 48,
+      "Very Poor": 21,
+      "Good": 63
+    },
+    "fertility_distribution": {
+      "Low Fertility": 53,
+      "Very Fertile": 217,
+      "Moderately Fertile": 85,
+      "Poor": 21,
+      "Fertile": 124
+    },
+    "ph_distribution": {
+      "Neutral": 181,
+      "Slightly Acidic": 141,
+      "Slightly Alkaline": 78,
+      "Alkaline": 55,
+      "Acidic": 45
+    },
+    "soil_type_distribution": {
+      "Sandy": 122,
+      "Loamy": 84,
+      "Clay Loam": 99,
+      "Sandy Loam": 95,
+      "Clay": 100
+    },
+    "avg_health": 52.3,
+    "avg_quality": 74.2,
+    "avg_fertility": 70.8,
+    "nutrient_health_rate": 53.7,
+    "top_recommendations": [
+      "\ud83d\udd3d Avoid phosphate fertilizers temporarily",
+      "\ud83d\udea8 Significant soil issues detected. Consider remediation before cultivation.",
+      "\u26a0\ufe0f Some nutrients need adjustment before planting.",
+      "\ud83d\udd3d Reduce potash application",
+      "\ud83d\udd3d Reduce nitrogen application, use low-N fertilizer"
+    ]
+  },
+  "cluster_info": {
+    "Cluster 1": {
+      "label": "High Fertility",
+      "samples": 167,
+      "avg_nitrogen": 74.9,
+      "avg_phosphorus": 61.3,
+      "avg_potassium": 49.8,
+      "avg_ph": 6.4
+    },
+    "Cluster 2": {
+      "label": "Low Fertility",
+      "samples": 123,
+      "avg_nitrogen": 35.1,
+      "avg_phosphorus": 26.5,
+      "avg_potassium": 22.0,
+      "avg_ph": 7.8
+    },
+    "Cluster 3": {
+      "label": "High Fertility",
+      "samples": 114,
+      "avg_nitrogen": 82.3,
+      "avg_phosphorus": 69.3,
+      "avg_potassium": 59.2,
+      "avg_ph": 6.1
+    },
+    "Cluster 4": {
+      "label": "Moderate Fertility",
+      "samples": 96,
+      "avg_nitrogen": 50.4,
+      "avg_phosphorus": 41.8,
+      "avg_potassium": 36.2,
+      "avg_ph": 7.1
+    }
+  }
+}

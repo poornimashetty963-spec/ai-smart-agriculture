@@ -1,0 +1,108 @@
+{
+  "generated_at": "2026-06-16T10:26:27.006562",
+  "total_records": 1000,
+  "disease_distribution": {
+    "Bacterial Spot": 204,
+    "Healthy": 203,
+    "Powdery Mildew": 201,
+    "Leaf Blight": 196,
+    "Rust Disease": 196
+  },
+  "severity_distribution": {
+    "Low": 408,
+    "Moderate": 208,
+    "High": 195,
+    "Severe": 189
+  },
+  "disease_risk_summary": {
+    "Leaf Blight": {
+      "avg_confidence": 65.8,
+      "sample_count": 196,
+      "high_risk_count": 90,
+      "high_risk_pct": 45.9
+    },
+    "Rust Disease": {
+      "avg_confidence": 67.7,
+      "sample_count": 196,
+      "high_risk_count": 99,
+      "high_risk_pct": 50.5
+    },
+    "Powdery Mildew": {
+      "avg_confidence": 67.2,
+      "sample_count": 201,
+      "high_risk_count": 102,
+      "high_risk_pct": 50.7
+    },
+    "Bacterial Spot": {
+      "avg_confidence": 66.6,
+      "sample_count": 204,
+      "high_risk_count": 93,
+      "high_risk_pct": 45.6
+    },
+    "Healthy": {
+      "avg_confidence": 91.5,
+      "sample_count": 203,
+      "high_risk_count": 0,
+      "high_risk_pct": 0.0
+    }
+  },
+  "crop_disease_matrix": {
+    "Barley": {
+      "Healthy": 15,
+      "Powdery Mildew": 36,
+      "Rust Disease": 30
+    },
+    "Cotton": {
+      "Bacterial Spot": 53,
+      "Healthy": 22
+    },
+    "Gram": {
+      "Healthy": 15,
+      "Powdery Mildew": 42,
+      "Rust Disease": 46
+    },
+    "Groundnut": {
+      "Bacterial Spot": 61,
+      "Healthy": 19,
+      "Powdery Mildew": 40
+    },
+    "Maize": {
+      "Healthy": 21,
+      "Leaf Blight": 54,
+      "Rust Disease": 46
+    },
+    "Mustard": {
+      "Healthy": 19,
+      "Powdery Mildew": 40
+    },
+    "Rice": {
+      "Healthy": 20,
+      "Leaf Blight": 45
+    },
+    "Soybean": {
+      "Bacterial Spot": 38,
+      "Healthy": 19
+    },
+    "Sugarcane": {
+      "Bacterial Spot": 52,
+      "Healthy": 24,
+      "Leaf Blight": 54,
+      "Rust Disease": 34
+    },
+    "Turmeric": {
+      "Healthy": 14
+    },
+    "Wheat": {
+      "Healthy": 15,
+      "Leaf Blight": 43,
+      "Powdery Mildew": 43,
+      "Rust Disease": 40
+    }
+  },
+  "model_performance": {
+    "accuracy": 0.89,
+    "precision": 0.87,
+    "recall": 0.85,
+    "f1_score": 0.86
+  }
+}
